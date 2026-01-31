@@ -1,0 +1,55 @@
+body {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center; 
+    min-height: 100vh;      
+    margin: 0;
+    gap: 20px; 
+    font-family: sans-serif; 
+}
+
+#message {
+    font-size: 2rem;
+    font-weight: bold;
+    height: 40px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+#restart-btn {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: none;
+}
+
+div.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    width: 300px;
+    height: 300px;
+    gap: 5px;
+
+    margin: auto;
+    margin-top: 50px;
+}
+
+div.square {
+    border: 1px solid #333;
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.square:hover {
+    background-color: #f0f0f0;
+}
